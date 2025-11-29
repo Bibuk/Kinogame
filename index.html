@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Найди меня</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="home" class="screen active">
+        <h1 class="game-title">Найди меня</h1>
+        <button id="startButton" class="start-button">Начать игру</button>
+    </div>
+
+    <div id="videoScreen" class="screen">
+        <video id="mainVideo" class="fullscreen-video">
+            <source src="" type="video/mp4">
+        </video>
+    </div>
+
+    <div id="choiceScreen" class="screen">
+        <div class="choice-container">
+            <button class="choice-button" data-choice="teeth">Зубы</button>
+            <button class="choice-button" data-choice="eyes">Глаза</button>
+            <button class="choice-button" data-choice="hands">Руки</button>
+            <button class="choice-button" data-choice="armpits">Подмышки</button>
+        </div>
+    </div>
+
+    <div id="finalChoiceScreen" class="screen">
+        <div class="choice-container">
+            <button class="choice-button" data-final="eliminate">Ликвидировать</button>
+            <button class="choice-button" data-final="admit">Впустить</button>
+        </div>
+    </div>
+
+    <audio id="menuMusic" loop>
+        <source src="No, I'm not a human OST — Super Visitor (www.lightaudio.ru).mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
